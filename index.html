@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alder SpaceFarm Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <
+        <main>
+            <div class="container" id="container">
+                <header>Alder SpaceFarm Simulator</header>
+                <div class="gameArea">
+                    <p id="credits">Alderite Credits: 0</p>
+                    <p id="water">Water: 0</p>
+                    <p id="vergies">Vergies: 0</p>
+                    <p id = "meat">Meat: 0</p>   
+                    <p id="strength">Strength: 0</p>    
+                    <p id="xp">XP: 0</p> 
+                </div> 
+                <div id="text">
+                    Welcome traveller!!!This is planet Alder your journey has brought you to the most peaceful planet in the Alderon Alliance enjoy your journey!!!
+                </div>
+                
+                <!-- Shop Menu Display -->
+                <div id="shopMenu" class="shop-menu" style="display: none;">
+                    <h3>🛒 Red Ape's Intergalactic Shop</h3>
+                    <div class="shop-items">
+                        <div class="shop-item">
+                            <div class="item-icon">🌱</div>
+                            <div class="item-info">
+                                <h4>Vergies</h4>
+                                <p>Fresh intergalactic vegetables</p>
+                                <div class="item-price">Sell: 10 vergies = 100 credits</div>
+                            </div>
+                            <button class="shop-btn" onclick="sellVergies()">Sell</button>
+                        </div>
+                        
+                        <div class="shop-item">
+                            <div class="item-icon">💧</div>
+                            <div class="item-info">
+                                <h4>Water</h4>
+                                <p>Pure Alder water - 300 gallons</p>
+                                <div class="item-price">Buy: 150 credits</div>
+                            </div>
+                            <button class="shop-btn" onclick="buyWater()">Buy</button>
+                        </div>
+                        
+                        <div class="shop-item">
+                            <div class="item-icon">🥩</div>
+                            <div class="item-info">
+                                <h4>Meat</h4>
+                                <p>Alderite elk meat - 1 portion</p>
+                                <div class="item-price">Buy: 100 credits</div>
+                            </div>
+                            <button class="shop-btn" onclick="buyMeat()">Buy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button id="btn1">Shop</button>
+                    <button id ="btn2">Greenery</button>
+                    <button id = "btn3">Hunt</button>
+                    <button id="btn4">Kreas's Eatery</button>
+                </div>
+            </div>
+        </main>
+       <script src ="script.js"></script>
+    </body>
+    </html>
